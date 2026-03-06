@@ -1,0 +1,2 @@
+total_rows,missing_rate,bad_timestamp_rate,wrong_unit_rate,out_of_range_rate,dq_score
+5000,0.02,0.0,0.9710899103787222,0.0,0.7977820179242555
